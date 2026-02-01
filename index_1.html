@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>E-commerce Product Page</title>
+  <link rel="stylesheet" href="style_1.css" />
+</head>
+<body>
+  <h2>Product Catalog</h2>
+
+  <div class="controls">
+    <label>
+      Filter by Category:
+      <select id="categoryFilter">
+        <option value="all">All</option>
+      </select>
+    </label>
+
+    <label>
+      Sort by:
+      <select id="sortSelect">
+        <option value="price-asc">Price ↑</option>
+        <option value="price-desc">Price ↓</option>
+        <option value="name-asc">Name ↑</option>
+        <option value="name-desc">Name ↓</option>
+        <option value="rating-asc">Rating ↑</option>
+        <option value="rating-desc">Rating ↓</option>
+      </select>
+    </label>
+  </div>
+
+  <div id="productList" class="product-list"></div>
+
+  <script src="script_1.js"></script>
+</body>
+</html>
